@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tigrillo Barbería · Página de muestra</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --selva:#0E3B2C; --selva-2:#0A2C21; --ambar:#E8A33D; --papel:#F3F5F0; --tinta:#102018; --poste:#C2362B; --gris:#5A6A62; --linea:#D5DDD6;
+  --disp:"Big Shoulders Display",Impact,sans-serif; --body:"Figtree",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--papel);color:var(--tinta);font:17px/1.6 var(--body)}
+a{color:inherit}
+img{max-width:100%}
+:focus-visible{outline:3px solid var(--ambar);outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+
+/* ribbon */
+.muestra{background:var(--tinta);color:#E9EEE9;font-size:14px;text-align:center;padding:9px 16px}
+.muestra a{color:var(--ambar);font-weight:600}
+
+/* header */
+header{position:sticky;top:0;z-index:40;background:rgba(243,245,240,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--linea)}
+.nav{display:flex;align-items:center;gap:20px;height:64px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:var(--disp);font-weight:900;font-size:26px;letter-spacing:.5px;color:var(--selva)}
+.logo svg{flex:none}
+.nav ul{display:flex;gap:22px;list-style:none;margin:0 0 0 auto;padding:0}
+.nav ul a{text-decoration:none;font-weight:500;font-size:15px}
+.nav ul a:hover{color:var(--selva);text-decoration:underline;text-underline-offset:5px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;font:600 16px var(--body);border-radius:999px;padding:13px 24px;border:2px solid transparent;cursor:pointer;text-decoration:none;transition:transform .15s,background .15s}
+.btn:active{transform:scale(.97)}
+.btn-wa{background:#1F9D55;color:#fff}
+.btn-wa:hover{background:#178246}
+.btn-out{border-color:currentColor;background:transparent}
+.btn-amb{background:var(--ambar);color:var(--tinta)}
+.btn-amb:hover{background:#f0b65d}
+.nav .btn{padding:9px 18px;font-size:15px}
+@media(max-width:860px){.nav ul{display:none}.nav .btn{margin-left:auto}}
+
+/* hero */
+.hero{background:var(--selva);color:#fff;position:relative;overflow:hidden}
+.hero-in{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;padding:64px 22px 72px;align-items:center}
+.estado{display:inline-flex;align-items:center;gap:10px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:7px 15px 7px 12px;font-size:15px;font-weight:500}
+.punto{width:10px;height:10px;border-radius:50%;background:#3DDC84;box-shadow:0 0 0 0 rgba(61,220,132,.6);animation:latido 2s infinite}
+.punto.cerrado{background:var(--poste);animation:none}
+@keyframes latido{70%{box-shadow:0 0 0 10px rgba(61,220,132,0)}100%{box-shadow:0 0 0 0 rgba(61,220,132,0)}}
+.hero h1{font-family:var(--disp);font-weight:900;font-size:clamp(54px,8.6vw,108px);line-height:.9;margin:22px 0 18px;letter-spacing:-.5px;text-transform:none}
+.hero p.lead{font-size:19px;max-width:30ch;color:#D7E4DC;margin:0 0 30px}
+.hero .acciones{display:flex;flex-wrap:wrap;gap:12px}
+.hero .btn-out{color:#fff}
+.datos{display:flex;gap:28px;flex-wrap:wrap;margin-top:34px;font-size:15px;color:#BFD2C7}
+.datos b{display:block;color:#fff;font-size:17px}
+
+/* barber pole — the one memorable element */
+.poste{justify-self:center;width:min(240px,60vw);aspect-ratio:1/2.3;position:relative}
+.poste .tubo{position:absolute;inset:34px 26px;border-radius:18px;overflow:hidden;border:4px solid #e9ecea;box-shadow:inset -14px 0 24px rgba(0,0,0,.25),inset 10px 0 16px rgba(255,255,255,.35)}
+.poste .rayas{position:absolute;inset:-100% 0 0 0;background:repeating-linear-gradient(-35deg,var(--poste) 0 26px,#fff 26px 46px,#1d4fa0 46px 72px,#fff 72px 92px);animation:gira 4s linear infinite}
+@keyframes gira{to{transform:translateY(50%)}}
+.poste .tapa{position:absolute;left:12px;right:12px;height:38px;background:linear-gradient(90deg,#9c7a2c,var(--ambar) 40%,#fbe1a6 55%,#a8842f);border-radius:12px}
+.poste .tapa.arriba{top:0;border-radius:40px 40px 10px 10px}
+.poste .tapa.abajo{bottom:0;border-radius:10px 10px 40px 40px}
+@media(prefers-reduced-motion:reduce){.poste .rayas,.punto{animation:none}}
+@media(max-width:860px){.hero-in{grid-template-columns:1fr;padding:46px 22px 56px}.poste{display:none}}
+
+/* sections */
+section{padding:84px 0}
+.titulo{font-family:var(--disp);font-weight:800;font-size:clamp(40px,5.4vw,64px);line-height:.95;margin:0 0 12px;color:var(--selva)}
+.intro{color:var(--gris);max-width:58ch;margin:0 0 40px}
+
+/* servicios */
+.servicios{display:grid;grid-template-columns:1fr 1fr;gap:0 56px}
+.serv{display:grid;grid-template-columns:1fr auto;gap:2px 16px;padding:18px 0;border-bottom:1px dashed #b9c6bd}
+.serv h3{margin:0;font-size:19px;font-weight:700}
+.serv .precio{font-family:var(--disp);font-weight:800;font-size:30px;line-height:1;color:var(--selva);align-self:center;grid-row:span 2}
+.serv p{margin:0;color:var(--gris);font-size:15px}
+.serv .reservar{grid-column:1/-1;justify-self:start;margin-top:8px;background:none;border:0;padding:0;font:600 15px var(--body);color:#1F7A47;cursor:pointer;text-decoration:underline;text-underline-offset:4px}
+@media(max-width:760px){.servicios{grid-template-columns:1fr}}
+
+/* agenda */
+.agenda{background:var(--selva-2);color:#fff}
+.agenda .titulo{color:#fff}
+.agenda .intro{color:#B8CCC0}
+.form{display:grid;grid-template-columns:1.2fr .8fr;gap:28px}
+.paso{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.14);border-radius:18px;padding:22px 22px 24px;margin-bottom:16px}
+.paso legend{font-family:var(--disp);font-weight:800;font-size:24px;padding:0;margin-bottom:12px;float:left;width:100%}
+.paso legend span{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--ambar);color:var(--tinta);font-size:18px;margin-right:10px;vertical-align:3px}
+fieldset{border:0;margin:0;padding:0;min-width:0}
+.opciones{display:flex;flex-wrap:wrap;gap:9px;clear:both}
+.opciones input{position:absolute;opacity:0;pointer-events:none}
+.opciones label{cursor:pointer;border:1.5px solid rgba(255,255,255,.28);border-radius:999px;padding:9px 16px;font-size:15px;font-weight:500;transition:background .12s,border-color .12s}
+.opciones label small{color:#B8CCC0;margin-left:6px;font-weight:400}
+.opciones input:checked+label{background:var(--ambar);border-color:var(--ambar);color:var(--tinta)}
+.opciones input:checked+label small{color:#5b3d07}
+.opciones input:focus-visible+label{outline:3px solid #fff;outline-offset:2px}
+.opciones input:disabled+label{opacity:.35;cursor:not-allowed;text-decoration:line-through}
+.nombre{width:100%;font:500 16px var(--body);padding:13px 16px;border-radius:12px;border:1.5px solid rgba(255,255,255,.28);background:rgba(0,0,0,.18);color:#fff;clear:both}
+.nombre::placeholder{color:#8fa79a}
+.resumen{position:sticky;top:90px;align-self:start;background:var(--papel);color:var(--tinta);border-radius:22px;padding:26px;overflow:hidden}
+.resumen:before{content:"";position:absolute;left:0;right:0;top:0;height:10px;background:repeating-linear-gradient(-35deg,var(--poste) 0 14px,#fff 14px 24px,#1d4fa0 24px 38px,#fff 38px 48px)}
+.resumen h3{font-family:var(--disp);font-size:30px;margin:8px 0 14px;color:var(--selva)}
+.resumen dl{margin:0 0 18px;display:grid;grid-template-columns:auto 1fr;gap:9px 14px;font-size:15px}
+.resumen dt{color:var(--gris)}
+.resumen dd{margin:0;font-weight:600;text-align:right}
+.total{display:flex;justify-content:space-between;align-items:baseline;border-top:1px dashed #b9c6bd;padding-top:14px;margin-bottom:18px}
+.total b{font-family:var(--disp);font-size:42px;line-height:1;color:var(--selva)}
+.resumen .btn{width:100%}
+.aviso{font-size:13px;color:var(--gris);margin:12px 0 0}
+.falta{color:var(--poste);font-size:14px;font-weight:600;min-height:20px;margin:0 0 10px}
+@media(max-width:860px){.form{grid-template-columns:1fr}.resumen{position:relative}}
+
+/* galeria */
+.galeria{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.corte{aspect-ratio:3/4;border-radius:16px;position:relative;overflow:hidden;background:#DDE6DF;display:flex;align-items:flex-end;padding:14px}
+.corte svg{position:absolute;inset:0;width:100%;height:100%}
+.corte span{position:relative;background:var(--papel);border-radius:999px;padding:5px 12px;font-size:14px;font-weight:600}
+.corte:nth-child(1){grid-column:span 2;grid-row:span 2;aspect-ratio:auto}
+@media(max-width:760px){.galeria{grid-template-columns:1fr 1fr}.corte:nth-child(1){grid-column:span 2;aspect-ratio:4/3;grid-row:auto}}
+
+/* barberos */
+.equipo{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.barbero .foto{aspect-ratio:1;border-radius:50% 50% 18px 18px;display:grid;place-items:center;font-family:var(--disp);font-weight:900;font-size:76px;color:#fff;margin-bottom:14px}
+.barbero h3{margin:0;font-size:21px}
+.barbero p{margin:4px 0 0;color:var(--gris);font-size:15px}
+@media(max-width:760px){.equipo{grid-template-columns:1fr 1fr}}
+
+/* confianza */
+.confianza{background:#E4EBE5}
+.razones{display:grid;grid-template-columns:repeat(3,1fr);gap:34px;margin-bottom:56px}
+.razones h3{font-size:19px;margin:12px 0 6px}
+.razones p{margin:0;color:var(--gris);font-size:15px}
+.razones svg{color:var(--selva)}
+.opiniones{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.opinion{background:var(--papel);border-radius:18px;padding:22px;margin:0}
+.opinion .estrellas{color:var(--ambar);letter-spacing:2px;font-size:18px}
+.opinion p{margin:8px 0 12px}
+.opinion footer{font-size:14px;color:var(--gris)}
+.nota-ejemplo{font-size:13px;color:var(--gris);margin-top:14px}
+.lealtad{display:flex;align-items:center;gap:24px;flex-wrap:wrap;background:var(--selva);color:#fff;border-radius:22px;padding:26px 28px;margin-top:40px}
+.lealtad h3{font-family:var(--disp);font-size:30px;margin:0;flex:1 1 220px;line-height:1}
+.sellos{display:flex;gap:8px}
+.sello{width:46px;height:46px;border-radius:50%;border:2px dashed rgba(255,255,255,.5);display:grid;place-items:center;font-weight:700;cursor:pointer;background:transparent;color:#fff;font:700 15px var(--body)}
+.sello.on{background:var(--ambar);border-style:solid;border-color:var(--ambar);color:var(--tinta)}
+.sello.gratis{border-color:var(--ambar);color:var(--ambar)}
+.sello.gratis.on{color:var(--tinta)}
+@media(max-width:860px){.razones,.opiniones{grid-template-columns:1fr}}
+
+/* ubicacion */
+.ubic{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:start}
+.mapa{border-radius:22px;overflow:hidden;background:#DCE5DD;aspect-ratio:4/3;position:relative}
+.mapa svg{width:100%;height:100%;display:block}
+.mapa .btn{position:absolute;left:18px;bottom:18px}
+table.horario{width:100%;border-collapse:collapse;font-size:16px;margin-bottom:22px}
+.horario td{padding:11px 4px;border-bottom:1px solid var(--linea)}
+.horario td:last-child{text-align:right;font-variant-numeric:tabular-nums}
+.horario tr.hoy td{font-weight:700;color:var(--selva)}
+.horario tr.hoy td:first-child:after{content:" · hoy";font-weight:500;color:var(--gris)}
+.contacto{display:grid;gap:10px;font-size:16px}
+.contacto a{text-decoration:none;display:flex;gap:10px;align-items:center}
+.contacto a:hover{text-decoration:underline}
+@media(max-width:860px){.ubic{grid-template-columns:1fr}}
+
+/* faq */
+details{border-bottom:1px solid var(--linea);padding:18px 0}
+summary{cursor:pointer;font-weight:600;font-size:18px;list-style:none;display:flex;justify-content:space-between;gap:20px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";font-family:var(--disp);font-size:30px;line-height:.8;color:var(--selva);transition:transform .2s}
+details[open] summary:after{transform:rotate(45deg)}
+details p{margin:10px 0 0;color:var(--gris);max-width:65ch}
+
+/* footer */
+.pie{background:var(--tinta);color:#C9D5CE;padding:52px 0 110px;font-size:15px}
+.pie .wrap{display:flex;flex-wrap:wrap;gap:30px;justify-content:space-between;align-items:flex-start}
+.pie .logo{color:#fff}
+.redes{display:flex;gap:12px}
+.redes a{width:42px;height:42px;border-radius:50%;border:1px solid rgba(255,255,255,.25);display:grid;place-items:center}
+.redes a:hover{background:rgba(255,255,255,.1)}
+.credito{flex-basis:100%;border-top:1px solid rgba(255,255,255,.14);padding-top:22px;color:#93A69B}
+.credito b{color:var(--ambar)}
+
+/* floating */
+.flotante{position:fixed;right:18px;bottom:18px;z-index:50;width:60px;height:60px;border-radius:50%;background:#1F9D55;display:grid;place-items:center;box-shadow:0 8px 24px rgba(16,32,24,.35)}
+.flotante:hover{background:#178246}
+.toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);opacity:0;background:var(--tinta);color:#fff;padding:12px 20px;border-radius:999px;font-size:15px;transition:.25s;z-index:60;pointer-events:none}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+</style>
+</head>
+<body>
+
+<div class="muestra">Página de muestra de una barbería ficticia. Así puede verse la de tu negocio por $500. <a href="#credito">¿Quién la hizo?</a></div>
+
+<header>
+  <div class="wrap nav">
+    <a href="#inicio" class="logo" aria-label="Tigrillo Barbería, inicio">
+      <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="16" fill="#0E3B2C"/><path d="M9 21c3-8 13-8 16 0" stroke="#E8A33D" stroke-width="3" fill="none" stroke-linecap="round"/><circle cx="12.5" cy="14" r="2" fill="#E8A33D"/><circle cx="21.5" cy="14" r="2" fill="#E8A33D"/></svg>
+      Tigrillo
+    </a>
+    <ul>
+      <li><a href="#servicios">Precios</a></li>
+      <li><a href="#agenda">Agendar</a></li>
+      <li><a href="#cortes">Cortes</a></li>
+      <li><a href="#ubicacion">Ubicación</a></li>
+    </ul>
+    <a href="#agenda" class="btn btn-amb">Agendar cita</a>
+  </div>
+</header>
+
+<main id="inicio">
+<section class="hero" style="padding:0">
+  <div class="wrap hero-in">
+    <div>
+      <span class="estado"><i class="punto" id="punto"></i><span id="estadoTxt">Revisando horario…</span></span>
+      <h1>Sales fresco, sin esperar turno</h1>
+      <p class="lead">Barbería en Terán, Tuxtla. Fades, cortes clásicos y barba con toalla caliente. Aparta tu hora en un minuto.</p>
+      <div class="acciones">
+        <a href="#agenda" class="btn btn-amb">Apartar mi cita</a>
+        <a href="#servicios" class="btn btn-out">Ver precios</a>
+      </div>
+      <div class="datos">
+        <div><b>Desde $100</b>barba y perfilado</div>
+        <div><b>3 barberos</b>con más de 5 años</div>
+        <div><b>Aire acondicionado</b>y wifi mientras esperas</div>
+      </div>
+    </div>
+    <div class="poste" aria-hidden="true">
+      <div class="tapa arriba"></div>
+      <div class="tubo"><div class="rayas"></div></div>
+      <div class="tapa abajo"></div>
+    </div>
+  </div>
+</section>
+
+<section id="servicios">
+  <div class="wrap">
+    <h2 class="titulo">Precios claros</h2>
+    <p class="intro">Lo que ves es lo que pagas. Toca «Apartar este» y te llevamos directo a la agenda con el servicio elegido.</p>
+    <div class="servicios" id="listaServicios"></div>
+  </div>
+</section>
+
+<section id="agenda" class="agenda">
+  <div class="wrap">
+    <h2 class="titulo">Aparta tu cita</h2>
+    <p class="intro">Elige servicio, barbero y hora. Al final se abre WhatsApp con tu mensaje ya escrito: solo lo envías y te confirmamos.</p>
+    <div class="form">
+      <form id="formAgenda" onsubmit="return false">
+        <fieldset class="paso"><legend><span>1</span>¿Qué te hacemos?</legend><div class="opciones" id="optServ"></div></fieldset>
+        <fieldset class="paso"><legend><span>2</span>¿Con quién?</legend><div class="opciones" id="optBarb"></div></fieldset>
+        <fieldset class="paso"><legend><span>3</span>¿Qué día?</legend><div class="opciones" id="optDia"></div></fieldset>
+        <fieldset class="paso"><legend><span>4</span>¿A qué hora?</legend><div class="opciones" id="optHora"></div></fieldset>
+        <fieldset class="paso"><legend><span>5</span>¿Cómo te llamas?</legend><input class="nombre" id="nombre" autocomplete="given-name" placeholder="Tu nombre" maxlength="40"></fieldset>
+      </form>
+      <aside class="resumen" aria-live="polite">
+        <h3>Tu cita</h3>
+        <dl>
+          <dt>Servicio</dt><dd id="rServ">—</dd>
+          <dt>Barbero</dt><dd id="rBarb">—</dd>
+          <dt>Día</dt><dd id="rDia">—</dd>
+          <dt>Hora</dt><dd id="rHora">—</dd>
+          <dt>Duración</dt><dd id="rDur">—</dd>
+        </dl>
+        <div class="total"><span>Total a pagar en el local</span><b id="rTotal">$0</b></div>
+        <p class="falta" id="falta"></p>
+        <a class="btn btn-wa" id="enviar" href="#" role="button">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.1.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.4-.2Z"/></svg>
+          Enviar por WhatsApp
+        </a>
+        <p class="aviso">Si no puedes llegar, avísanos por WhatsApp y movemos tu cita sin costo.</p>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section id="cortes">
+  <div class="wrap">
+    <h2 class="titulo">Cortes recientes</h2>
+    <p class="intro">Aquí van las fotos reales de los cortes de la barbería. Cada foto lleva el nombre del estilo para que el cliente lo pida tal cual.</p>
+    <div class="galeria" id="galeria"></div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2 class="titulo">Quién te corta</h2>
+    <p class="intro">Cada barbero tiene su especialidad. Si ya tienes a tu favorito, elígelo al agendar.</p>
+    <div class="equipo">
+      <div class="barbero"><div class="foto" style="background:#0E3B2C">M</div><h3>Mateo</h3><p>Fades y diseños con navaja. 7 años cortando.</p></div>
+      <div class="barbero"><div class="foto" style="background:#B07A22">R</div><h3>Rubén</h3><p>Corte clásico con tijera y barba con toalla caliente.</p></div>
+      <div class="barbero"><div class="foto" style="background:#2F5D86">S</div><h3>Sofía</h3><p>Cortes para niños y perfilado de cejas. Mucha paciencia.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="confianza">
+  <div class="wrap">
+    <h2 class="titulo">Por qué volver</h2>
+    <p class="intro">Lo que esperan los clientes antes de dejar que alguien les toque la cabeza.</p>
+    <div class="razones">
+      <div><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3l7 3v6c0 4.5-3 8-7 9-4-1-7-4.5-7-9V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg><h3>Herramienta desinfectada</h3><p>Navaja nueva por cliente y máquinas limpias en cada corte.</p></div>
+      <div><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><h3>Tu hora se respeta</h3><p>Si agendas, te atendemos a tu hora. Sin cita también, según haya lugar.</p></div>
+      <div><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18"/></svg><h3>Pagas como quieras</h3><p>Efectivo, transferencia o tarjeta. Precio fijo, sin sorpresas.</p></div>
+    </div>
+    <div class="opiniones">
+      <figure class="opinion"><div class="estrellas" aria-label="5 de 5">★★★★★</div><p>“Agendé por WhatsApp en la mañana y a las 5 ya estaba en la silla. El fade quedó parejo.”</p><footer>Cliente de ejemplo</footer></figure>
+      <figure class="opinion"><div class="estrellas" aria-label="5 de 5">★★★★★</div><p>“Llevé a mi hijo de 4 años y no lloró. Le pusieron caricaturas y salió feliz.”</p><footer>Clienta de ejemplo</footer></figure>
+      <figure class="opinion"><div class="estrellas" aria-label="4 de 5">★★★★☆</div><p>“Buen corte y buen precio. Los sábados hay que agendar, se llena.”</p><footer>Cliente de ejemplo</footer></figure>
+    </div>
+    <p class="nota-ejemplo">Opiniones de ejemplo. En la página real se ponen las opiniones verdaderas de los clientes, con su permiso.</p>
+    <div class="lealtad">
+      <h3>Tu quinto corte va por la casa</h3>
+      <div class="sellos" id="sellos" aria-label="Tarjeta de lealtad de prueba: toca para sellar"></div>
+    </div>
+  </div>
+</section>
+
+<section id="ubicacion">
+  <div class="wrap ubic">
+    <div class="mapa">
+      <svg viewBox="0 0 400 300" role="img" aria-label="Mapa ilustrado de la zona">
+        <rect width="400" height="300" fill="#DCE5DD"/>
+        <path d="M0 210 C90 190 160 240 400 200" stroke="#fff" stroke-width="22" fill="none"/>
+        <path d="M130 0 L170 300" stroke="#fff" stroke-width="14"/>
+        <path d="M0 90 L400 120" stroke="#fff" stroke-width="10"/>
+        <path d="M290 0 L270 300" stroke="#fff" stroke-width="10"/>
+        <rect x="190" y="138" width="60" height="42" rx="6" fill="#C9D6CB"/>
+        <rect x="30" y="120" width="80" height="60" rx="6" fill="#C9D6CB"/>
+        <rect x="300" y="20" width="80" height="80" rx="40" fill="#B9D3BC"/>
+        <text x="20" y="232" font-family="Figtree" font-size="12" fill="#5A6A62">Blvd. Belisario Domínguez</text>
+        <g transform="translate(212 104)"><path d="M0 0c-14 0-24 10-24 23 0 17 24 37 24 37s24-20 24-37C24 10 14 0 0 0z" fill="#C2362B"/><circle cy="22" r="8" fill="#fff"/></g>
+      </svg>
+      <a class="btn btn-amb" href="https://www.google.com/maps/search/?api=1&query=Ter%C3%A1n%2C%20Tuxtla%20Guti%C3%A9rrez" target="_blank" rel="noopener">Cómo llegar en Google Maps</a>
+    </div>
+    <div>
+      <h2 class="titulo">Dónde y cuándo</h2>
+      <p class="intro" style="margin-bottom:22px">Av. Ejemplo 123, Col. Terán, Tuxtla Gutiérrez. A dos cuadras del bulevar, con estacionamiento en la calle.</p>
+      <table class="horario" id="horario"></table>
+      <div class="contacto">
+        <a href="#agenda"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1F9D55" stroke-width="2" aria-hidden="true"><path d="M21 12a9 9 0 1 1-4-7.5L21 3l-1.5 4A9 9 0 0 1 21 12z"/></svg>WhatsApp: 961 000 0000 (número de ejemplo)</a>
+        <span>Instagram y Facebook: @tigrillobarberia (de ejemplo)</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap" style="max-width:820px">
+    <h2 class="titulo">Preguntas frecuentes</h2>
+    <details><summary>¿Necesito cita o puedo llegar?</summary><p>Puedes llegar sin cita y te atendemos según haya lugar. Con cita te atendemos a tu hora, sobre todo viernes y sábado.</p></details>
+    <details><summary>¿Cuánto tarda un corte?</summary><p>Un corte normal toma unos 40 minutos y corte con barba alrededor de una hora. En la agenda ves la duración de cada servicio.</p></details>
+    <details><summary>¿Cortan a niños?</summary><p>Sí, desde 2 años. Sofía se especializa en niños y tenemos silla especial y caricaturas.</p></details>
+    <details><summary>¿Qué pasa si llego tarde?</summary><p>Te esperamos hasta 10 minutos. Si vas a llegar más tarde, avísanos por WhatsApp y buscamos otro horario.</p></details>
+  </div>
+</section>
+</main>
+
+<footer class="pie">
+  <div class="wrap">
+    <div><a href="#inicio" class="logo">Tigrillo</a><p style="margin:8px 0 0;max-width:32ch">Barbería de ejemplo en Terán, Tuxtla Gutiérrez.</p></div>
+    <div class="redes" aria-label="Redes sociales de ejemplo">
+      <a href="#inicio" aria-label="Facebook (ejemplo)"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 8h3V4h-3c-2.8 0-4 1.8-4 4.5V11H7v4h3v9h4v-9h3l1-4h-4V8.8c0-.5.3-.8 1-.8z"/></svg></a>
+      <a href="#inicio" aria-label="Instagram (ejemplo)"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+      <a href="#inicio" aria-label="TikTok (ejemplo)"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16 3c.4 2.4 1.9 3.9 4 4.1v3.3c-1.5 0-2.9-.4-4-1.2v6.3A5.5 5.5 0 1 1 10.5 10v3.4a2.2 2.2 0 1 0 2.2 2.2V3H16z"/></svg></a>
+    </div>
+    <p class="credito" id="credito">Página de muestra hecha por <b>Imanol Ruiz</b>. Hago la página de tu barbería con tus fotos, precios, ubicación, horario y botón de WhatsApp: <b>$500</b> en total, $250 para empezar.</p>
+  </div>
+</footer>
+
+<a class="flotante" href="#agenda" aria-label="Agendar por WhatsApp">
+  <svg width="30" height="30" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.1.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.4-.2Z"/></svg>
+</a>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+(function(){
+  // Número de WhatsApp de la barbería. En la muestra va vacío: WhatsApp abre y deja elegir a quién mandarlo.
+  var WA = "";
+  var SERV=[
+    {id:"corte",n:"Corte de cabello",d:"Máquina y tijera, lavado y peinado",p:150,m:40},
+    {id:"fade",n:"Fade o desvanecido",d:"Low, mid o high fade, con navaja",p:170,m:45},
+    {id:"combo",n:"Corte + barba",d:"Corte completo y barba con toalla caliente",p:230,m:60},
+    {id:"barba",n:"Barba y perfilado",d:"Rebaje, línea con navaja y aceite",p:100,m:25},
+    {id:"nino",n:"Corte para niño",d:"Hasta 12 años, con caricaturas",p:120,m:30},
+    {id:"cejas",n:"Cejas con navaja",d:"Limpieza y diseño",p:50,m:10}
+  ];
+  var BARB=[{id:"cual",n:"El que esté libre"},{id:"mateo",n:"Mateo"},{id:"ruben",n:"Rubén"},{id:"sofia",n:"Sofía"}];
+  // 0=domingo
+  var HOR={1:[10,20],2:[10,20],3:[10,20],4:[10,20],5:[10,21],6:[9,21],0:[10,15]};
+  var DIAS=["domingo","lunes","martes","miércoles","jueves","viernes","sábado"];
+  var $=function(id){return document.getElementById(id)};
+  function money(n){return "$"+n}
+  function h12(h,mi){var am=h<12?"am":"pm";var hh=h%12||12;return hh+":"+(mi<10?"0":"")+mi+" "+am}
+  function toast(t){var e=$("toast");e.textContent=t;e.classList.add("show");clearTimeout(e._t);e._t=setTimeout(function(){e.classList.remove("show")},2200)}
+
+  // estado abierto/cerrado
+  function estado(){
+    var now=new Date(),d=now.getDay(),h=now.getHours()+now.getMinutes()/60,r=HOR[d];
+    var abierto=r&&h>=r[0]&&h<r[1];
+    $("punto").classList.toggle("cerrado",!abierto);
+    if(abierto){$("estadoTxt").textContent="Abierto ahora · cierra a las "+h12(r[1],0)}
+    else{var k=1,nd;while(k<8){nd=(d+k)%7;if(HOR[nd])break;k++}
+      var hoyAntes=r&&h<r[0];
+      $("estadoTxt").textContent="Cerrado · abre "+(hoyAntes?"hoy":(k===1?"mañana":"el "+DIAS[nd]))+" a las "+h12((hoyAntes?r:HOR[nd])[0],0)}
+  }
+  estado();setInterval(estado,60000);
+
+  // horario
+  var orden=[1,2,3,4,5,6,0],hoy=new Date().getDay();
+  $("horario").innerHTML=orden.map(function(d){var r=HOR[d];return '<tr class="'+(d===hoy?"hoy":"")+'"><td>'+DIAS[d].charAt(0).toUpperCase()+DIAS[d].slice(1)+'</td><td>'+(r?h12(r[0],0)+" a "+h12(r[1],0):"Cerrado")+'</td></tr>'}).join("");
+
+  // servicios
+  $("listaServicios").innerHTML=SERV.map(function(s){return '<div class="serv"><h3>'+s.n+'</h3><span class="precio">'+money(s.p)+'</span><p>'+s.d+' · '+s.m+' min</p><button class="reservar" data-s="'+s.id+'">Apartar este</button></div>'}).join("");
+
+  // opciones
+  function opts(cont,name,list,lab){$(cont).innerHTML=list.map(function(o,i){return '<input type="radio" name="'+name+'" id="'+name+i+'" value="'+o.id+'"'+(o.dis?" disabled":"")+'><label for="'+name+i+'">'+lab(o)+'</label>'}).join("")}
+  opts("optServ","serv",SERV,function(s){return s.n+'<small>'+money(s.p)+'</small>'});
+  opts("optBarb","barb",BARB,function(b){return b.n});
+  var dias=[];for(var i=0;i<7;i++){var dt=new Date();dt.setDate(dt.getDate()+i);if(!HOR[dt.getDay()])continue;dias.push({id:dt.toISOString().slice(0,10),n:(i===0?"Hoy":i===1?"Mañana":DIAS[dt.getDay()].charAt(0).toUpperCase()+DIAS[dt.getDay()].slice(1))+" "+dt.getDate(),date:dt})}
+  opts("optDia","dia",dias,function(d){return d.n});
+  function horas(){
+    var sel=document.querySelector('input[name=dia]:checked');var list=[];
+    if(sel){var d=dias.filter(function(x){return x.id===sel.value})[0];var r=HOR[d.date.getDay()];var now=new Date();var esHoy=d.date.toDateString()===now.toDateString();
+      for(var h=r[0];h<r[1];h++){for(var m=0;m<60;m+=30){var past=esHoy&&(h+m/60)<=(now.getHours()+now.getMinutes()/60+0.5);
+        // horarios ocupados de ejemplo, para que se vea real
+        var ocup=((h*7+m+d.date.getDate())%5===0);
+        list.push({id:h+":"+m,n:h12(h,m),dis:past||ocup})}}}
+    if(!list.length){$("optHora").innerHTML='<span style="color:#B8CCC0">Primero elige el día.</span>';return}
+    if(list.every(function(x){return x.dis})){$("optHora").innerHTML='<span style="color:#B8CCC0">Ya no quedan horas hoy. Elige otro día.</span>';return}
+    opts("optHora","hora",list,function(x){return x.n});
+  }
+  horas();
+
+  function val(n){var e=document.querySelector('input[name='+n+']:checked');return e?e.value:null}
+  function txt(n){var e=document.querySelector('input[name='+n+']:checked');return e?document.querySelector('label[for='+e.id+']').childNodes[0].textContent:null}
+  function resumen(){
+    var s=SERV.filter(function(x){return x.id===val("serv")})[0];
+    $("rServ").textContent=s?s.n:"—";$("rBarb").textContent=txt("barb")||"—";$("rDia").textContent=txt("dia")||"—";$("rHora").textContent=txt("hora")||"—";
+    $("rDur").textContent=s?s.m+" min":"—";$("rTotal").textContent=money(s?s.p:0);
+    var faltan=[];if(!s)faltan.push("servicio");if(!val("barb"))faltan.push("barbero");if(!val("dia"))faltan.push("día");if(!val("hora"))faltan.push("hora");if(!$("nombre").value.trim())faltan.push("tu nombre");
+    return {s:s,faltan:faltan};
+  }
+  document.addEventListener("change",function(e){if(e.target.name==="dia")horas();resumen();$("falta").textContent=""});
+  $("nombre").addEventListener("input",resumen);
+  $("enviar").addEventListener("click",function(e){
+    var r=resumen();
+    if(r.faltan.length){e.preventDefault();$("falta").textContent="Te falta elegir: "+r.faltan.join(", ")+".";return}
+    var msg="Hola, soy "+$("nombre").value.trim()+". Quiero apartar una cita en Tigrillo Barbería:\n• "+r.s.n+" ("+money(r.s.p)+")\n• Con: "+txt("barb")+"\n• "+txt("dia")+" a las "+txt("hora")+"\n¿Me confirman?";
+    this.href="https://wa.me/"+WA+"?text="+encodeURIComponent(msg);this.target="_blank";this.rel="noopener";
+    toast("Abriendo WhatsApp con tu cita…");
+  });
+  document.addEventListener("click",function(e){var b=e.target.closest(".reservar");if(!b)return;var i=SERV.findIndex(function(x){return x.id===b.dataset.s});var inp=$("serv"+i);inp.checked=true;resumen();$("agenda").scrollIntoView({behavior:"smooth"});toast(SERV[i].n+" elegido. Ahora escoge barbero y hora.")});
+
+  // galeria (ilustraciones en lugar de fotos)
+  var cortes=[["Mid fade con diseño","#0E3B2C","#E8A33D"],["Clásico con raya","#2F5D86","#F3F5F0"],["Buzz cut","#B07A22","#102018"],["Barba perfilada","#C2362B","#F3F5F0"],["Pompadour","#102018","#E8A33D"]];
+  $("galeria").innerHTML=cortes.map(function(c,i){return '<div class="corte" style="background:'+c[1]+'"><svg viewBox="0 0 120 160" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><circle cx="60" cy="72" r="30" fill="'+c[2]+'" opacity=".95"/><path d="M30 66c2-24 58-28 60 0 '+(i%2?'-8-6-20-14-30-14s-22 6-30 14':'-10-4-22-4-30 0s-22 4-30 0')+'z" fill="'+c[1]+'" opacity=".55"/><rect x="40" y="104" width="40" height="60" rx="16" fill="'+c[2]+'" opacity=".9"/></svg><span>'+c[0]+'</span></div>'}).join("");
+
+  // tarjeta de lealtad (demo)
+  var n=0;function sellos(){$("sellos").innerHTML=[1,2,3,4,5].map(function(k){return '<button class="sello'+(k===5?" gratis":"")+(k<=n?" on":"")+'" data-k="'+k+'" aria-label="Sello '+k+'">'+(k===5?"Gratis":k)+'</button>'}).join("")}
+  sellos();$("sellos").addEventListener("click",function(e){var b=e.target.closest(".sello");if(!b)return;n=n>=5?0:n+1;sellos();if(n===5)toast("¡Corte gratis desbloqueado! Así funciona la tarjeta.")});
+})();
+</script>
+</body>
+</html>
