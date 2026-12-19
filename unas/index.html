@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pétalo Nail Studio · Página de muestra</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--vino:#6E1A37;--vino2:#541129;--rubor:#FBEDEB;--rosa:#E9A3A8;--menta:#2C8C76;--tinta:#2A1219;--gris:#76616A;--linea:#EBD9DA;--disp:"Fraunces",Georgia,serif;--body:"Figtree",system-ui,sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--rubor);color:var(--tinta);font:17px/1.6 var(--body);overflow-x:clip}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--menta);outline-offset:3px}
+.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:var(--disp);line-height:1.05;margin:0}
+section{padding:80px 0}
+.titulo{font-size:clamp(36px,5vw,52px);color:var(--vino);margin-bottom:10px}
+.intro{color:var(--gris);max-width:58ch;margin:0 0 36px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;font:600 16px var(--body);border-radius:999px;padding:13px 24px;min-height:48px;border:2px solid transparent;cursor:pointer;text-decoration:none;transition:transform .15s,background .15s}
+.btn:active{transform:scale(.97)}
+.btn-wa{background:#1F9D55;color:#fff}.btn-wa:hover{background:#178246}
+.btn-rosa{background:var(--rosa);color:var(--tinta)}.btn-rosa:hover{background:#f0b7bb}
+.btn-out{border-color:currentColor;background:transparent}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.muestra{background:var(--tinta);color:#F3E6E8;font-size:14px;text-align:center;padding:9px 16px}
+.muestra a{color:var(--rosa);font-weight:600}
+header{position:sticky;top:0;z-index:40;background:rgba(251,237,235,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--linea)}
+.nav{display:flex;align-items:center;gap:20px;height:64px}
+.logo{display:flex;align-items:center;gap:9px;text-decoration:none;font-family:var(--disp);font-weight:800;font-size:25px;color:var(--vino)}
+.nav ul{display:flex;gap:22px;list-style:none;margin:0 0 0 auto;padding:0}
+.nav ul a{text-decoration:none;font-weight:500;font-size:15px}
+.nav ul a:hover{color:var(--vino);text-decoration:underline;text-underline-offset:5px}
+.nav .btn{padding:8px 18px;min-height:42px;font-size:15px;background:var(--vino);color:#fff}
+@media(max-width:860px){.nav ul{display:none}.nav .btn{margin-left:auto}}
+</style>
+<div class="muestra">Página de muestra de un salón ficticio. Así puede verse la de tu negocio por $500. <a href="#credito">¿Quién la hizo?</a></div>
+<header>
+  <div class="wrap nav">
+    <a href="#inicio" class="logo" aria-label="Pétalo Nail Studio, inicio">
+      <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><path d="M15 3c5 5 5 12 0 17-5-5-5-12 0-17z" fill="#6E1A37"/><path d="M4 13c7 0 11 4 11 11-7 0-11-4-11-11zM26 13c-7 0-11 4-11 11 7 0 11-4 11-11z" fill="#E9A3A8"/></svg>
+      Pétalo
+    </a>
+    <ul>
+      <li><a href="#servicios">Precios</a></li>
+      <li><a href="#colores">Colores</a></li>
+      <li><a href="#disenos">Diseños</a></li>
+      <li><a href="#ubicacion">Ubicación</a></li>
+    </ul>
+    <a href="#agenda" class="btn">Agendar cita</a>
+  </div>
+</header>
+
+<style>
+.hero{background:var(--vino);color:#fff;overflow:hidden}
+.hero-in{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:36px;align-items:center;padding:60px 20px 0}
+.estado{display:inline-flex;align-items:center;gap:10px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:999px;padding:7px 15px 7px 12px;font-size:15px;font-weight:500}
+.punto{width:10px;height:10px;border-radius:50%;background:#5BE3A8;animation:latido 2s infinite}
+.punto.cerrado{background:var(--rosa);animation:none}
+@keyframes latido{0%{box-shadow:0 0 0 0 rgba(91,227,168,.6)}70%{box-shadow:0 0 0 10px rgba(91,227,168,0)}100%{box-shadow:0 0 0 0 rgba(91,227,168,0)}}
+.hero h1{font-size:clamp(46px,7.4vw,88px);margin:22px 0 18px;letter-spacing:-.5px}
+.hero h1 em{font-style:italic;color:var(--rosa)}
+.lead{font-size:19px;max-width:32ch;color:#F2D9DE;margin:0 0 28px}
+.acciones{display:flex;flex-wrap:wrap;gap:12px}
+.hero .btn-out{color:#fff}
+.datos{display:flex;gap:28px;flex-wrap:wrap;margin:34px 0 60px;font-size:15px;color:#E6C5CC}
+.datos b{display:block;color:#fff;font-size:17px}
+.frascos{display:flex;align-items:flex-end;justify-content:center;gap:clamp(8px,2vw,18px);height:100%;min-height:340px;padding-top:30px}
+.frasco{display:flex;flex-direction:column;align-items:center;transform-origin:bottom center;animation:mece 5s ease-in-out infinite}
+.frasco:nth-child(2){animation-delay:-1.2s}.frasco:nth-child(3){animation-delay:-2.4s}.frasco:nth-child(4){animation-delay:-3.6s}
+@keyframes mece{50%{transform:rotate(-2.5deg)}}
+.tapa{width:30px;height:86px;border-radius:8px 8px 4px 4px;background:linear-gradient(90deg,#1b0a10,#4a2530 45%,#1b0a10)}
+.cuello{width:42px;height:10px;background:#d9c2c6;border-radius:3px}
+.cuerpo{width:clamp(64px,9vw,86px);height:clamp(96px,13vw,124px);border-radius:16px 16px 22px 22px;position:relative;box-shadow:inset -10px 0 18px rgba(0,0,0,.25),inset 8px 0 12px rgba(255,255,255,.35)}
+.cuerpo:after{content:"";position:absolute;left:14%;top:14%;width:16%;height:55%;border-radius:20px;background:rgba(255,255,255,.35)}
+.frasco span{font-size:13px;color:#F2D9DE;margin:10px 0 18px}
+@media(max-width:860px){.hero-in{grid-template-columns:1fr;padding-top:44px}.frascos{min-height:0;justify-content:flex-start;margin-bottom:8px}.datos{margin-bottom:24px}}
+</style>
+<main id="inicio">
+<section class="hero" style="padding:0">
+  <div class="wrap hero-in">
+    <div>
+      <span class="estado"><i class="punto" id="punto"></i><span id="estadoTxt">Revisando horario…</span></span>
+      <h1>Uñas que duran, <em>sin esperar</em> turno</h1>
+      <p class="lead">Salón de uñas en Arboledas, Tuxtla. Gelish, acrílico, pedicure spa y pestañas. Aparta tu hora en un minuto.</p>
+      <div class="acciones">
+        <a href="#agenda" class="btn btn-rosa">Apartar mi cita</a>
+        <a href="#servicios" class="btn btn-out">Ver precios</a>
+      </div>
+      <div class="datos">
+        <div><b>Desde $150</b>gelish en manos</div>
+        <div><b>3 manicuristas</b>certificadas</div>
+        <div><b>Material esterilizado</b>en cada cita</div>
+      </div>
+    </div>
+    <div class="frascos" id="frascos" aria-hidden="true"></div>
+  </div>
+</section>
+
+<style>
+.cats{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:26px}
+.cats button{font:600 15px var(--body);padding:10px 18px;min-height:44px;border-radius:999px;border:1.5px solid var(--linea);background:#fff;color:var(--tinta);cursor:pointer}
+.cats button.on{background:var(--vino);border-color:var(--vino);color:#fff}
+.servicios{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 52px}
+.serv{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 16px;padding:18px 0;border-bottom:1px dashed #d9bfc2}
+.serv h3{font:700 19px var(--body)}
+.serv .precio{font-family:var(--disp);font-weight:800;font-size:30px;color:var(--vino);align-self:center;grid-row:span 2}
+.serv p{margin:0;color:var(--gris);font-size:15px}
+.serv .reservar{grid-column:1/-1;justify-self:start;margin-top:8px;background:none;border:0;padding:6px 0;font:600 15px var(--body);color:var(--menta);cursor:pointer;text-decoration:underline;text-underline-offset:4px}
+@media(max-width:760px){.servicios{grid-template-columns:1fr}}
+</style>
+<section id="servicios">
+  <div class="wrap">
+    <h2 class="titulo">Precios claros</h2>
+    <p class="intro">Lo que ves es lo que pagas: el diseño sencillo ya va incluido. Toca «Apartar este» y te llevamos a la agenda con el servicio elegido.</p>
+    <div class="cats" id="cats" role="tablist"></div>
+    <div class="servicios" id="listaServicios"></div>
+  </div>
+</section>
+
+<style>
+.colores{background:#fff}
+.picker{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:40px;align-items:center}
+.mano{display:flex;justify-content:center;gap:12px;align-items:flex-end;background:var(--rubor);border-radius:28px;padding:40px 20px 0;height:330px;overflow:hidden}
+.dedo{width:58px;border-radius:30px 30px 0 0;background:#E7B99D;display:flex;justify-content:center;padding-top:16px}
+.dedo:nth-child(1){height:210px}.dedo:nth-child(2){height:262px}.dedo:nth-child(3){height:280px}.dedo:nth-child(4){height:250px}.dedo:nth-child(5){height:150px;width:62px}
+.una{width:38px;height:54px;border-radius:19px 19px 10px 10px;box-shadow:inset -6px 0 10px rgba(0,0,0,.18),inset 4px 2px 8px rgba(255,255,255,.45);transition:background .25s}
+.tonos{display:grid;grid-template-columns:repeat(auto-fill,minmax(64px,1fr));gap:12px;margin:18px 0 22px}
+.tono{aspect-ratio:1;border-radius:50%;border:3px solid #fff;box-shadow:0 0 0 1.5px var(--linea);cursor:pointer;padding:0}
+.tono[aria-pressed=true]{box-shadow:0 0 0 3px var(--vino)}
+.elegido{font-size:18px;margin:0 0 6px}.elegido b{color:var(--vino)}
+@media(max-width:860px){.picker{grid-template-columns:1fr}.mano{height:280px}}
+</style>
+<section id="colores" class="colores">
+  <div class="wrap picker">
+    <div class="mano" aria-hidden="true">
+      <div class="dedo"><div class="una"></div></div><div class="dedo"><div class="una"></div></div><div class="dedo"><div class="una"></div></div><div class="dedo"><div class="una"></div></div><div class="dedo"><div class="una"></div></div>
+    </div>
+    <div>
+      <h2 class="titulo">Elige tu color antes de llegar</h2>
+      <p class="intro" style="margin-bottom:0">Toca un tono y míralo en la mano. Lo guardamos en tu cita para tenerlo listo.</p>
+      <div class="tonos" id="tonos"></div>
+      <p class="elegido">Tu color: <b id="nombreTono">—</b></p>
+      <a href="#agenda" class="btn btn-rosa">Agendar con este color</a>
+    </div>
+  </div>
+</section>
+
+<style>
+.agenda{background:var(--vino2);color:#fff}
+.agenda .titulo{color:#fff}.agenda .intro{color:#E3C3CA}
+.form{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:28px}
+.paso{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16);border-radius:18px;padding:22px;margin:0 0 16px}
+.paso legend{font-family:var(--disp);font-weight:800;font-size:23px;padding:0;margin-bottom:12px;float:left;width:100%}
+.paso legend span{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--rosa);color:var(--tinta);font:700 17px var(--body);margin-right:10px;vertical-align:3px}
+fieldset{border:0;margin:0;padding:0;min-width:0}
+.opciones{display:flex;flex-wrap:wrap;gap:9px;clear:both}
+.opciones input{position:absolute;opacity:0;pointer-events:none}
+.opciones label{cursor:pointer;border:1.5px solid rgba(255,255,255,.3);border-radius:999px;padding:9px 16px;min-height:44px;display:inline-flex;align-items:center;font-size:15px;font-weight:500}
+.opciones label small{color:#E3C3CA;margin-left:6px;font-weight:400}
+.opciones input:checked+label{background:var(--rosa);border-color:var(--rosa);color:var(--tinta)}
+.opciones input:checked+label small{color:#5b2230}
+.opciones input:focus-visible+label{outline:3px solid #fff;outline-offset:2px}
+.opciones input:disabled+label{opacity:.35;cursor:not-allowed;text-decoration:line-through}
+.nombre{width:100%;font:500 16px var(--body);padding:13px 16px;border-radius:12px;border:1.5px solid rgba(255,255,255,.3);background:rgba(0,0,0,.18);color:#fff;clear:both}
+.nombre::placeholder{color:#C9A2AB}
+.resumen{position:sticky;top:90px;align-self:start;background:var(--rubor);color:var(--tinta);border-radius:22px;padding:24px}
+.resumen h3{font-size:30px;margin:0 0 14px;color:var(--vino)}
+.resumen dl{margin:0 0 16px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:9px 14px;font-size:15px}
+.resumen dt{color:var(--gris)}.resumen dd{margin:0;font-weight:600;text-align:right}
+.total{display:flex;justify-content:space-between;align-items:baseline;border-top:1px dashed #d9bfc2;padding-top:14px;margin-bottom:16px}
+.total b{font-family:var(--disp);font-size:40px;color:var(--vino)}
+.resumen .btn{width:100%}
+.falta{color:#B3261E;font-size:14px;font-weight:600;min-height:20px;margin:0 0 10px}
+.aviso{font-size:13px;color:var(--gris);margin:12px 0 0}
+@media(max-width:860px){.form{grid-template-columns:1fr}.resumen{position:relative;top:0}}
+</style>
+<section id="agenda" class="agenda">
+  <div class="wrap">
+    <h2 class="titulo">Aparta tu cita</h2>
+    <p class="intro">Elige servicio, manicurista y hora. Al final se abre WhatsApp con tu cita ya escrita: solo la envías y te confirmamos.</p>
+    <div class="form">
+      <form id="formAgenda" onsubmit="return false">
+        <fieldset class="paso"><legend><span>1</span>¿Qué te hacemos?</legend><div class="opciones" id="optServ"></div></fieldset>
+        <fieldset class="paso"><legend><span>2</span>¿Con quién?</legend><div class="opciones" id="optEsp"></div></fieldset>
+        <fieldset class="paso"><legend><span>3</span>¿Qué día?</legend><div class="opciones" id="optDia"></div></fieldset>
+        <fieldset class="paso"><legend><span>4</span>¿A qué hora?</legend><div class="opciones" id="optHora"></div></fieldset>
+        <fieldset class="paso"><legend><span>5</span>¿Cómo te llamas?</legend><input class="nombre" id="nombre" autocomplete="given-name" placeholder="Tu nombre" maxlength="40"></fieldset>
+      </form>
+      <aside class="resumen" aria-live="polite">
+        <h3>Tu cita</h3>
+        <dl>
+          <dt>Servicio</dt><dd id="rServ">—</dd>
+          <dt>Color</dt><dd id="rColor">Lo eliges en el salón</dd>
+          <dt>Con</dt><dd id="rEsp">—</dd>
+          <dt>Día</dt><dd id="rDia">—</dd>
+          <dt>Hora</dt><dd id="rHora">—</dd>
+          <dt>Duración</dt><dd id="rDur">—</dd>
+        </dl>
+        <div class="total"><span>Total en el salón</span><b id="rTotal">$0</b></div>
+        <p class="falta" id="falta"></p>
+        <a class="btn btn-wa" id="enviar" href="#agenda" role="button">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.1.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.4-.2Z"/></svg>
+          Enviar por WhatsApp
+        </a>
+        <p class="aviso">Te esperamos 10 minutos. Si no puedes llegar, avísanos y movemos tu cita sin costo.</p>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<style>
+.galeria{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.diseno{aspect-ratio:3/4;border-radius:18px;position:relative;overflow:hidden;display:flex;align-items:flex-end;padding:12px}
+.diseno .unas{position:absolute;inset:0;display:flex;justify-content:center;align-items:center;gap:8px}
+.diseno .u{width:16%;aspect-ratio:.62;border-radius:40px 40px 14px 14px;box-shadow:inset -5px 0 8px rgba(0,0,0,.15)}
+.diseno span{position:relative;background:#fff;border-radius:999px;padding:5px 12px;font-size:14px;font-weight:600}
+.diseno:first-child{grid-column:span 2;grid-row:span 2;aspect-ratio:auto}
+.diseno:first-child .u{width:13%}
+.nota-ej{font-size:13px;color:var(--gris);margin-top:14px}
+@media(max-width:760px){.galeria{grid-template-columns:repeat(2,minmax(0,1fr))}.diseno:first-child{aspect-ratio:4/3;grid-row:auto}}
+</style>
+<section id="disenos">
+  <div class="wrap">
+    <h2 class="titulo">Diseños recientes</h2>
+    <p class="intro">Aquí van las fotos reales de los trabajos del salón, con el nombre del diseño para que la clienta lo pida tal cual.</p>
+    <div class="galeria" id="galeria"></div>
+    <p class="nota-ej">Ilustraciones de ejemplo: en la página real van las fotos del salón.</p>
+  </div>
+</section>
+
+<style>
+.promos{background:var(--vino);color:#fff}
+.promos .titulo{color:#fff}
+.promo-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.promo{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:20px;padding:24px}
+.promo .dia{font:600 14px var(--body);color:var(--rosa)}
+.promo h3{font-size:28px;margin:6px 0 8px}
+.promo p{margin:0;color:#E3C3CA;font-size:15px}
+.lealtad{display:flex;align-items:center;gap:22px;flex-wrap:wrap;background:var(--rubor);color:var(--tinta);border-radius:22px;padding:24px 26px;margin-top:22px}
+.lealtad h3{font-size:28px;flex:1 1 220px;color:var(--vino)}
+.sellos{display:flex;gap:8px;flex-wrap:wrap}
+.sello{width:48px;height:48px;border-radius:50%;border:2px dashed var(--rosa);display:grid;place-items:center;cursor:pointer;background:transparent;color:var(--vino);font:700 14px var(--body)}
+.sello.on{background:var(--vino);border-style:solid;border-color:var(--vino);color:#fff}
+.sello.gratis{border-color:var(--menta);color:var(--menta)}.sello.gratis.on{background:var(--menta);color:#fff}
+@media(max-width:860px){.promo-grid{grid-template-columns:1fr}}
+</style>
+<section class="promos">
+  <div class="wrap">
+    <h2 class="titulo">Promociones de la semana</h2>
+    <p class="intro" style="color:#E3C3CA">El salón las cambia cuando quiera, sin pagar de más.</p>
+    <div class="promo-grid">
+      <div class="promo"><div class="dia">Martes</div><h3>Pedi spa −20%</h3><p>Pedicure spa con exfoliación y masaje a $280 en lugar de $350.</p></div>
+      <div class="promo"><div class="dia">Miércoles</div><h3>Ven con tu amiga</h3><p>Dos gelish en manos por $260. Agenden juntas en la misma hora.</p></div>
+      <div class="promo"><div class="dia">Toda la semana</div><h3>Retiro gratis</h3><p>Si vienes por un nuevo set, quitarte el anterior no cuesta.</p></div>
+    </div>
+    <div class="lealtad">
+      <h3>Tu sexta visita va por la casa</h3>
+      <div class="sellos" id="sellos" aria-label="Tarjeta de lealtad de prueba: toca para sellar"></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.razones{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;margin-bottom:50px}
+.razones h3{font:700 19px var(--body);margin:12px 0 6px}
+.razones p{margin:0;color:var(--gris);font-size:15px}
+.razones svg{color:var(--vino)}
+.opiniones{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.opinion{background:#fff;border-radius:18px;padding:22px;margin:0}
+.opinion .estrellas{color:#C9822B;letter-spacing:2px;font-size:18px}
+.opinion p{margin:8px 0 12px}
+.opinion footer{font-size:14px;color:var(--gris)}
+@media(max-width:860px){.razones,.opiniones{grid-template-columns:1fr}}
+</style>
+<section>
+  <div class="wrap">
+    <h2 class="titulo">Por qué volver</h2>
+    <p class="intro">Lo que una clienta revisa antes de confiarte sus manos.</p>
+    <div class="razones">
+      <div><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3l7 3v6c0 4.5-3 8-7 9-4-1-7-4.5-7-9V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg><h3>Herramienta esterilizada</h3><p>Limas nuevas para cada clienta y pinzas en autoclave.</p></div>
+      <div><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><h3>Tu hora se respeta</h3><p>Una clienta por manicurista: si agendas, no esperas.</p></div>
+      <div><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 20l10-16"/><circle cx="6" cy="7" r="3"/><circle cx="18" cy="17" r="3"/></svg><h3>Duran de verdad</h3><p>Gelish de 3 semanas. Si se levanta antes de 5 días, lo arreglamos gratis.</p></div>
+    </div>
+    <div class="opiniones">
+      <figure class="opinion"><div class="estrellas" aria-label="5 de 5">★★★★★</div><p>“Elegí el color en la página y cuando llegué ya lo tenían listo. Salí en una hora.”</p><footer>Clienta de ejemplo</footer></figure>
+      <figure class="opinion"><div class="estrellas" aria-label="5 de 5">★★★★★</div><p>“El precio fue justo el que decía la página, sin cobros raros al final.”</p><footer>Clienta de ejemplo</footer></figure>
+      <figure class="opinion"><div class="estrellas" aria-label="4 de 5">★★★★☆</div><p>“Muy bonito el diseño de flores. Los sábados hay que agendar antes.”</p><footer>Clienta de ejemplo</footer></figure>
+    </div>
+    <p class="nota-ej">Opiniones de ejemplo. En la página real van las opiniones verdaderas de las clientas, con su permiso.</p>
+  </div>
+</section>
+
+<style>
+.ubic{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px;align-items:start}
+.mapa{border-radius:22px;overflow:hidden;background:#F3DCDC;aspect-ratio:4/3;position:relative}
+.mapa svg{width:100%;height:100%;display:block}
+.mapa .btn{position:absolute;left:16px;bottom:16px}
+table.horario{width:100%;border-collapse:collapse;font-size:16px;margin-bottom:22px}
+.horario td{padding:11px 4px;border-bottom:1px solid var(--linea)}
+.horario td:last-child{text-align:right;font-variant-numeric:tabular-nums}
+.horario tr.hoy td{font-weight:700;color:var(--vino)}
+.horario tr.hoy td:first-child:after{content:" · hoy";font-weight:500;color:var(--gris)}
+.contacto{display:grid;gap:10px}
+@media(max-width:860px){.ubic{grid-template-columns:1fr}}
+</style>
+<section id="ubicacion" style="background:#fff">
+  <div class="wrap ubic">
+    <div class="mapa">
+      <svg viewBox="0 0 400 300" role="img" aria-label="Mapa ilustrado de la zona">
+        <rect width="400" height="300" fill="#F3DCDC"/>
+        <path d="M0 200 C100 180 170 230 400 190" stroke="#fff" stroke-width="22" fill="none"/>
+        <path d="M120 0 L160 300" stroke="#fff" stroke-width="14"/>
+        <path d="M0 80 L400 110" stroke="#fff" stroke-width="10"/>
+        <path d="M300 0 L280 300" stroke="#fff" stroke-width="10"/>
+        <rect x="180" y="128" width="64" height="44" rx="6" fill="#E8C6C8"/>
+        <rect x="24" y="110" width="78" height="58" rx="6" fill="#E8C6C8"/>
+        <circle cx="345" cy="50" r="36" fill="#CFE5DC"/>
+        <text x="16" y="222" font-family="Figtree" font-size="12" fill="#76616A">Blvd. Belisario Domínguez</text>
+        <g transform="translate(212 94)"><path d="M0 0c-14 0-24 10-24 23 0 17 24 37 24 37s24-20 24-37C24 10 14 0 0 0z" fill="#6E1A37"/><circle cy="22" r="8" fill="#fff"/></g>
+      </svg>
+      <a class="btn btn-rosa" href="https://www.google.com/maps/search/?api=1&query=Arboledas%2C%20Tuxtla%20Guti%C3%A9rrez" target="_blank" rel="noopener">Cómo llegar en Google Maps</a>
+    </div>
+    <div>
+      <h2 class="titulo">Dónde y cuándo</h2>
+      <p class="intro" style="margin-bottom:20px">Calle Ejemplo 123, Col. Arboledas, Tuxtla Gutiérrez. A una cuadra del bulevar, con estacionamiento en la calle.</p>
+      <table class="horario" id="horario"></table>
+      <div class="contacto">
+        <a href="#agenda">WhatsApp: 961 000 0000 (número de ejemplo)</a>
+        <span>Instagram y Facebook: @petalonails (de ejemplo)</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+details{border-bottom:1px solid var(--linea);padding:18px 0}
+summary{cursor:pointer;font-weight:600;font-size:18px;list-style:none;display:flex;justify-content:space-between;gap:20px;min-height:32px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";font-family:var(--disp);font-size:30px;line-height:.8;color:var(--vino);transition:transform .2s}
+details[open] summary:after{transform:rotate(45deg)}
+details p{margin:10px 0 0;color:var(--gris);max-width:65ch}
+</style>
+<section>
+  <div class="wrap" style="max-width:820px">
+    <h2 class="titulo">Preguntas frecuentes</h2>
+    <details><summary>¿Cuánto dura el gelish?</summary><p>Unas 3 semanas con buen cuidado. Si se levanta antes de 5 días, lo arreglamos sin costo.</p></details>
+    <details><summary>¿Puedo llegar sin cita?</summary><p>Sí, te atendemos según haya lugar. Viernes y sábado conviene agendar.</p></details>
+    <details><summary>¿Cuánto tarda un set de acrílico?</summary><p>Alrededor de dos horas con diseño sencillo. En la agenda ves la duración de cada servicio.</p></details>
+    <details><summary>¿Cómo pago?</summary><p>Efectivo, transferencia o tarjeta. El precio es el que ves en la página.</p></details>
+  </div>
+</section>
+</main>
+
+<style>
+.pie{background:var(--tinta);color:#E3D0D4;padding:50px 0 110px;font-size:15px}
+.pie .wrap{display:flex;flex-wrap:wrap;gap:28px;justify-content:space-between;align-items:flex-start}
+.pie .logo{color:#fff}
+.credito{flex-basis:100%;border-top:1px solid rgba(255,255,255,.14);padding-top:22px;color:#B9A2A8}
+.credito b{color:var(--rosa)}
+.flotante{position:fixed;right:18px;bottom:18px;z-index:50;width:60px;height:60px;border-radius:50%;background:#1F9D55;display:grid;place-items:center;box-shadow:0 8px 24px rgba(42,18,25,.35)}
+.toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);opacity:0;background:var(--tinta);color:#fff;padding:12px 20px;border-radius:999px;font-size:15px;transition:.25s;z-index:60;pointer-events:none;max-width:90vw;text-align:center}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+</style>
+<footer class="pie">
+  <div class="wrap">
+    <div><a href="#inicio" class="logo">Pétalo</a><p style="margin:8px 0 0;max-width:32ch">Salón de uñas de ejemplo en Arboledas, Tuxtla Gutiérrez.</p></div>
+    <p class="credito" id="credito">Página de muestra hecha por <b>Imanol Ruiz</b>. Hago la página de tu salón con tus fotos, precios, ubicación, horario y botón de WhatsApp para agendar: <b>$500</b> en total, $250 para empezar.</p>
+  </div>
+</footer>
+<a class="flotante" href="#agenda" aria-label="Agendar por WhatsApp"><svg width="30" height="30" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.1.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.4-.2Z"/></svg></a>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+{
+  // Número de WhatsApp del salón. En la muestra va vacío: WhatsApp abre y deja elegir a quién mandarlo.
+  const WA = "";
+  const CATS = ["Manos","Pies","Pestañas y cejas"];
+  const SERV = [
+    {id:"gelish",c:0,n:"Gelish en manos",d:"Limpieza, cutícula y gel de color",p:150,m:45},
+    {id:"acri",c:0,n:"Uñas acrílicas",d:"Set nuevo con diseño sencillo",p:350,m:120},
+    {id:"rubber",c:0,n:"Rubber base o polygel",d:"Nivelación y refuerzo de uña natural",p:280,m:75},
+    {id:"retoque",c:0,n:"Retoque de acrílico",d:"Relleno a las 2 o 3 semanas",p:250,m:90},
+    {id:"pedi",c:1,n:"Pedicure spa",d:"Exfoliación, masaje y esmalte",p:350,m:60},
+    {id:"pedigel",c:1,n:"Gelish en pies",d:"Limpieza rápida y gel de color",p:180,m:40},
+    {id:"acripie",c:1,n:"Acripie",d:"Acrílico en pies con gel",p:300,m:70},
+    {id:"lift",c:2,n:"Lifting de pestañas",d:"Con tinte, dura 6 semanas",p:350,m:50},
+    {id:"cejas",c:2,n:"Laminado de cejas",d:"Con diseño y tinte",p:300,m:45},
+    {id:"pestanas",c:2,n:"Extensiones de pestañas",d:"Clásicas, pelo por pelo",p:450,m:100}
+  ];
+  const ESP = [{id:"cual",n:"La que esté libre"},{id:"dani",n:"Dani"},{id:"valeria",n:"Vale"},{id:"karen",n:"Karen"}];
+  const TONOS = [["Rojo cereza","#B5122E"],["Vino","#6E1A37"],["Nude rosado","#E3B5A9"],["Rosa chicle","#F27DA6"],["Coral","#F2715A"],["Lila","#B79CD6"],["Verde menta","#9ED6C2"],["Azul noche","#1E2A55"],["Negro","#141014"],["Blanco leche","#F4EEE8"],["Chocolate","#5A3226"],["Dorado","#C9A24B"]];
+  const HOR = {1:[10,20],2:[10,20],3:[10,20],4:[10,20],5:[10,20],6:[9,18],0:null}; // 0 = domingo
+  const DIAS = ["domingo","lunes","martes","miércoles","jueves","viernes","sábado"];
+  const $ = id => document.getElementById(id);
+  const money = n => "$" + n;
+  const h12 = (h,mi) => (h%12||12) + ":" + (mi<10?"0":"") + mi + " " + (h<12?"am":"pm");
+  const cap = s => s.charAt(0).toUpperCase() + s.slice(1);
+  function toast(t){const e=$("toast");e.textContent=t;e.classList.add("show");clearTimeout(e._t);e._t=setTimeout(()=>e.classList.remove("show"),2300)}
+  let tono = null;
+
+  // frascos del hero
+  $("frascos").innerHTML = [TONOS[0],TONOS[2],TONOS[3],TONOS[7]].map(t=>'<div class="frasco"><div class="tapa"></div><div class="cuello"></div><div class="cuerpo" style="background:'+t[1]+'"></div><span>'+t[0]+'</span></div>').join("");
+
+  // abierto / cerrado
+  function estado(){
+    const now=new Date(),d=now.getDay(),h=now.getHours()+now.getMinutes()/60,r=HOR[d];
+    const abierto=!!r&&h>=r[0]&&h<r[1];
+    $("punto").classList.toggle("cerrado",!abierto);
+    if(abierto){$("estadoTxt").textContent="Abierto ahora · cierra a las "+h12(r[1],0);return}
+    if(r&&h<r[0]){$("estadoTxt").textContent="Cerrado · abre hoy a las "+h12(r[0],0);return}
+    let k=1,nd=(d+1)%7;while(!HOR[nd]&&k<7){k++;nd=(d+k)%7}
+    $("estadoTxt").textContent="Cerrado · abre "+(k===1?"mañana":"el "+DIAS[nd])+" a las "+h12(HOR[nd][0],0);
+  }
+  estado();setInterval(estado,60000);
+
+  // horario
+  const hoy=new Date().getDay();
+  $("horario").innerHTML=[1,2,3,4,5,6,0].map(d=>{const r=HOR[d];return '<tr class="'+(d===hoy?"hoy":"")+'"><td>'+cap(DIAS[d])+'</td><td>'+(r?h12(r[0],0)+" a "+h12(r[1],0):"Cerrado")+'</td></tr>'}).join("");
+
+  // servicios por categoría
+  let cat=0;
+  function pintaServicios(){
+    $("cats").innerHTML=CATS.map((c,i)=>'<button role="tab" aria-selected="'+(i===cat)+'" class="'+(i===cat?"on":"")+'" data-cat="'+i+'">'+c+'</button>').join("");
+    $("listaServicios").innerHTML=SERV.filter(s=>s.c===cat).map(s=>'<div class="serv"><h3>'+s.n+'</h3><span class="precio">'+money(s.p)+'</span><p>'+s.d+' · '+s.m+' min</p><button class="reservar" data-s="'+s.id+'">Apartar este</button></div>').join("");
+  }
+  pintaServicios();
+  $("cats").addEventListener("click",e=>{const b=e.target.closest("[data-cat]");if(!b)return;cat=+b.dataset.cat;pintaServicios()});
+
+  // selector de color
+  function pintaTonos(){
+    $("tonos").innerHTML=TONOS.map((t,i)=>'<button class="tono" style="background:'+t[1]+'" aria-label="'+t[0]+'" aria-pressed="'+(tono===i)+'" data-t="'+i+'"></button>').join("");
+    const c=tono===null?"#E3B5A9":TONOS[tono][1];
+    document.querySelectorAll(".una").forEach(u=>u.style.background=c);
+    $("nombreTono").textContent=tono===null?"—":TONOS[tono][0];
+    $("rColor").textContent=tono===null?"Lo eliges en el salón":TONOS[tono][0];
+  }
+  pintaTonos();
+  $("tonos").addEventListener("click",e=>{const b=e.target.closest("[data-t]");if(!b)return;tono=+b.dataset.t;pintaTonos()});
+
+  // agenda
+  function opts(cont,name,list,lab){$(cont).innerHTML=list.map((o,i)=>'<input type="radio" name="'+name+'" id="'+name+i+'" value="'+o.id+'"'+(o.dis?" disabled":"")+'><label for="'+name+i+'">'+lab(o)+'</label>').join("")}
+  opts("optServ","serv",SERV,s=>s.n+'<small>'+money(s.p)+'</small>');
+  opts("optEsp","esp",ESP,e=>e.n);
+  const dias=[];
+  for(let i=0;i<8&&dias.length<6;i++){const dt=new Date();dt.setDate(dt.getDate()+i);if(!HOR[dt.getDay()])continue;dias.push({id:"d"+i,n:(i===0?"Hoy":i===1?"Mañana":cap(DIAS[dt.getDay()]))+" "+dt.getDate(),date:dt})}
+  opts("optDia","dia",dias,d=>d.n);
+  function horas(){
+    const sel=document.querySelector('input[name=dia]:checked');const list=[];
+    if(sel){const d=dias.find(x=>x.id===sel.value);const r=HOR[d.date.getDay()];const now=new Date();const esHoy=d.date.toDateString()===now.toDateString();
+      for(let h=r[0];h<r[1];h++)for(let m=0;m<60;m+=30){
+        const pasada=esHoy&&(h+m/60)<=(now.getHours()+now.getMinutes()/60+0.5);
+        const ocupada=((h*7+m+d.date.getDate())%5===0); // horas ocupadas de ejemplo
+        list.push({id:h+":"+m,n:h12(h,m),dis:pasada||ocupada})}}
+    if(!list.length){$("optHora").innerHTML='<span style="color:#E3C3CA">Primero elige el día.</span>';return}
+    if(list.every(x=>x.dis)){$("optHora").innerHTML='<span style="color:#E3C3CA">Ya no quedan horas ese día. Elige otro.</span>';return}
+    opts("optHora","hora",list,x=>x.n);
+  }
+  horas();
+  const val=n=>{const e=document.querySelector('input[name='+n+']:checked');return e?e.value:null};
+  const txt=n=>{const e=document.querySelector('input[name='+n+']:checked');return e?document.querySelector('label[for='+e.id+']').childNodes[0].textContent:null};
+  function resumen(){
+    const s=SERV.find(x=>x.id===val("serv"));
+    $("rServ").textContent=s?s.n:"—";$("rEsp").textContent=txt("esp")||"—";$("rDia").textContent=txt("dia")||"—";$("rHora").textContent=txt("hora")||"—";
+    $("rDur").textContent=s?s.m+" min":"—";$("rTotal").textContent=money(s?s.p:0);
+    const faltan=[];if(!s)faltan.push("servicio");if(!val("esp"))faltan.push("manicurista");if(!val("dia"))faltan.push("día");if(!val("hora"))faltan.push("hora");if(!$("nombre").value.trim())faltan.push("tu nombre");
+    return {s,faltan};
+  }
+  document.addEventListener("change",e=>{if(e.target.name==="dia")horas();resumen();$("falta").textContent=""});
+  $("nombre").addEventListener("input",resumen);
+  $("enviar").addEventListener("click",function(e){
+    const r=resumen();
+    if(r.faltan.length){e.preventDefault();$("falta").textContent="Te falta elegir: "+r.faltan.join(", ")+".";return}
+    const msg="Hola, soy "+$("nombre").value.trim()+". Quiero apartar una cita en Pétalo Nail Studio:\n• "+r.s.n+" ("+money(r.s.p)+")"+(tono!==null?"\n• Color: "+TONOS[tono][0]:"")+"\n• Con: "+txt("esp")+"\n• "+txt("dia")+" a las "+txt("hora")+"\n¿Me confirman?";
+    this.href="https://wa.me/"+WA+"?text="+encodeURIComponent(msg);this.target="_blank";this.rel="noopener";
+    toast("Abriendo WhatsApp con tu cita…");
+  });
+  document.addEventListener("click",e=>{
+    const b=e.target.closest(".reservar");if(!b)return;
+    const i=SERV.findIndex(x=>x.id===b.dataset.s);$("serv"+i).checked=true;resumen();
+    $("agenda").scrollIntoView({behavior:"smooth"});toast(SERV[i].n+" elegido. Ahora escoge con quién y la hora.");
+  });
+
+  // galería (ilustraciones en lugar de fotos)
+  const DIS=[["French con brillo","#F6E3E1",["#fff","#fff","#fff","#fff"],"french"],["Flores a mano","#FBE0E6",["#F27DA6","#fff","#F27DA6","#fff"],"flor"],["Efecto espejo","#2A1219",["#C9A24B","#C9A24B","#C9A24B","#C9A24B"],""],["Rojo clásico","#F3D5D8",["#B5122E","#B5122E","#B5122E","#B5122E"],""],["Baby boomer","#EFE4DE",["#E3B5A9","#E3B5A9","#E3B5A9","#E3B5A9"],"ombre"]];
+  $("galeria").innerHTML=DIS.map(d=>'<div class="diseno" style="background:'+d[1]+'"><div class="unas">'+d[2].map((c,i)=>{
+    let bg=c;
+    if(d[3]==="french")bg="linear-gradient(#F2C9C3 70%,#fff 70%)";
+    if(d[3]==="ombre")bg="linear-gradient(#F4EEE8,#E3B5A9)";
+    if(d[3]==="flor"&&i%2)bg="radial-gradient(circle at 50% 45%,#F2C94C 0 9%,#F27DA6 10% 22%,#fff 23%)";
+    return '<div class="u" style="background:'+bg+'"></div>'}).join("")+'</div><span>'+d[0]+'</span></div>').join("");
+
+  // tarjeta de lealtad de prueba
+  let n=0;
+  function sellos(){$("sellos").innerHTML=[1,2,3,4,5,6].map(k=>'<button class="sello'+(k===6?" gratis":"")+(k<=n?" on":"")+'" aria-label="Sello '+k+'">'+(k===6?"Gratis":k)+'</button>').join("")}
+  sellos();
+  $("sellos").addEventListener("click",e=>{if(!e.target.closest(".sello"))return;n=n>=6?0:n+1;sellos();if(n===6)toast("¡Visita gratis desbloqueada! Así funciona la tarjeta.")});
+}
+</script>
+</body>
+</html>
